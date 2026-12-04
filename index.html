@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Keyring Bangladeshi</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&family=Pacifico&family=Lobster&family=Shrikhand&family=Kaushan+Script&family=Luckiest+Guy&family=Titan+One&family=Bowlby+One&family=Chewy&family=Permanent+Marker&family=Baloo+Da+2:wght@800&family=Fredoka:wght@700&family=Lilita+One&family=Bangers&family=Sigmar+One&family=Dancing+Script:wght@700&family=Galada&family=Atma:wght@700&family=Hind+Siliguri:wght@700&family=Berkshire+Swash&family=Playfair+Display:wght@700&family=Bree+Serif&family=Abril+Fatface&family=Courgette&family=Satisfy&family=Righteous&family=Great+Vibes&display=swap">
+<style>
+:root{--bg:#fbf8f2;--panel:#fff;--line:#e8e0d2;--ink:#1b1a17;--mute:#6f6a60;--lime:#ff5a2b;--coral:#d92d20;color-scheme:light;box-sizing:border-box}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.5;padding-bottom:env(safe-area-inset-bottom,0px)}
+button,input,select,textarea{font:inherit;color:var(--ink)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+.top{position:sticky;top:0;z-index:50;background:rgba(251,248,242,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.logo{font:800 1.05rem Unbounded,sans-serif;letter-spacing:-.02em}.logo i{font-style:normal;color:var(--lime)}
+.tag{font:400 .75rem "Space Mono",monospace;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.links{display:flex;align-items:center;gap:4px}
+.links a{font:500 .88rem "Space Grotesk",sans-serif;color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:999px;transition:background .15s}
+.links a:hover{background:#f1eadc}
+.links a.cta{background:var(--ink);color:#fff;margin-left:6px}.links a.cta:hover{background:var(--lime)}
+html{scroll-behavior:smooth}#design,#how,#f{scroll-margin-top:calc(var(--nh,64px) + 20px)}
+h1{font:800 clamp(2.2rem,7.5vw,5rem)/1 Unbounded,sans-serif;letter-spacing:-.04em;margin:26px 0 12px}
+h1 em{font-style:normal;color:var(--lime)}
+.lead{color:var(--mute);max-width:520px;margin:0 0 26px}
+.marq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;font:400 .8rem "Space Mono",monospace;color:var(--mute);padding:10px 0;margin-bottom:28px}
+.marq span{display:inline-block;padding-left:100%;animation:m 28s linear infinite}
+@keyframes m{to{transform:translateX(-100%)}}
+.grid{display:grid;grid-template-columns:1.05fr 1fr;gap:26px;align-items:start}
+.stage{position:sticky;top:calc(var(--nh,64px) + 16px);height:min(560px,70vh);border-radius:28px;border:1px solid var(--line);overflow:hidden;background:radial-gradient(circle at 50% 40%,#ffe6a0,#fff8e8 72%),#fff}
+.stage:before{content:"";position:absolute;inset:0;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/40px 40px;opacity:.35}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+.chip{position:absolute;left:16px;bottom:14px;font:400 .75rem "Space Mono",monospace;color:var(--mute);pointer-events:none}
+.price{position:absolute;right:16px;bottom:10px;font:800 1.6rem Unbounded,sans-serif;color:var(--lime);pointer-events:none}
+.step{box-shadow:0 4px 18px rgba(60,40,10,.06);background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:20px;margin-bottom:14px}
+.step h2{font:700 .8rem "Space Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--lime);margin:0 0 12px}
+.step h2 span{color:var(--mute);margin-left:8px;text-transform:none;letter-spacing:0}
+input,select,textarea{width:100%;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;outline:none;margin-bottom:10px}
+input:focus,select:focus,textarea:focus{border-color:var(--lime)}
+#l1{font:700 1.4rem "Space Grotesk"}
+.fonts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fonts button{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;text-align:left;cursor:pointer;font-size:1.35rem;line-height:1.2;overflow:hidden}
+.fonts button small{display:block;font:400 .68rem "Space Mono",monospace;color:var(--mute);margin-top:2px}
+.fonts .on,.sw .on{border-color:var(--lime);box-shadow:0 0 0 3px rgba(255,90,43,.2)}
+.des{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px}.des button{border:2px solid transparent;border-radius:16px;padding:12px 10px 8px;cursor:pointer;text-align:center;overflow:hidden}.des button span{display:block;font-size:1.45rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:1px 1px 0 rgba(0,0,0,.35),2px 2px 0 rgba(0,0,0,.3),3px 3px 0 rgba(0,0,0,.22)}.des small{display:block;font:700 .62rem "Space Mono",monospace;opacity:.85;color:inherit;margin-top:4px}.des .on{border-color:var(--lime);box-shadow:0 0 0 3px rgba(255,90,43,.25)}.sw{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px}
+.pre{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-bottom:6px}.pre button{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 10px;font-weight:700;font-size:.85rem;text-align:left;cursor:pointer}.pre .dot{flex:0 0 32px;height:32px;border-radius:50%;border:1px solid #d6dbe4}.pre .on{border-color:var(--lime);background:#fff4ee}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#f1ece2;border-radius:18px;padding:5px;margin-bottom:14px}.tabs button{border:0;background:none;border-radius:14px;padding:10px 4px;cursor:pointer;color:var(--mute);line-height:1.2}.tabs b{display:block;font-size:1rem}.tabs span{font-size:.8rem}.tabs .on{background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.ln{position:relative;margin-bottom:10px}.ln i{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:#f1ece2;font:700 .8rem "Space Grotesk";display:grid;place-items:center;font-style:normal}.ln input{margin:0;text-align:center;border:2.5px solid var(--ink);border-radius:16px;padding:14px 48px}.ln button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:#f1ece2;cursor:pointer;font-size:1.2rem}.dash{width:100%;border:2px dashed #cfc6b6;background:#fff;border-radius:16px;padding:11px;cursor:pointer;font-weight:700}
+.sw button{width:38px;height:38px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0}
+.lab{font:400 .78rem "Space Mono",monospace;color:var(--mute);margin:12px 0 8px;display:flex;justify-content:space-between}
+.q{display:flex;align-items:center;gap:16px;font:800 1.4rem Unbounded}
+.q button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:none;cursor:pointer;font-size:1.3rem}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sum{display:flex;justify-content:space-between;color:var(--mute);font-size:.92rem;margin:2px 0}
+.sum.t{color:var(--ink);font:800 1.1rem Unbounded;margin:10px 0 14px}
+.go{width:100%;border:0;border-radius:16px;background:var(--lime);color:#fff;font:800 1.05rem "Space Grotesk";padding:16px;cursor:pointer}
+#msg{color:var(--coral);font-weight:700;min-height:1.3em;margin:6px 0 0;font-size:.9rem}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:50px 0 30px}
+.how div{border:1px solid var(--line);border-radius:20px;padding:20px}
+.how b{font:800 2rem Unbounded;color:var(--coral)}.how p{margin:8px 0 0;color:var(--mute)}
+footer{color:var(--mute);font:400 .75rem "Space Mono",monospace;padding:20px 0 40px;border-top:1px solid var(--line)}
+@media(max-width:560px){.tag{display:none}.logo{font-size:.8rem}.links a{padding:7px 9px;font-size:.8rem}.links a.hide-m{display:none}.links a.cta{margin-left:2px}}
+@media(max-width:800px){#f{scroll-margin-top:calc(var(--nh,64px) + 320px)}#design{scroll-margin-top:var(--nh,64px)}.grid{grid-template-columns:1fr}.stage{top:var(--nh,64px);z-index:5;height:300px;border-radius:0 0 24px 24px;margin:0 -20px;border-top:0}.how{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header class="top" id="top"><div class="wrap"><nav><div class="logo">KEYRING <i>BANGLADESHI</i></div><div class="links"><a href="#design">Design</a><a href="#how" class="hide-m">How it works</a><a href="#delivery" class="hide-m">Delivery</a><a href="#f" class="cta">Order now</a></div></nav></div></header>
+<div class="wrap">
+<h1>Your name.<br><em>Your style.</em></h1>
+<p class="lead">Design a 3D-printed name keyring in seconds, see it spin, pay only when it reaches your hand. নিজের নামের কি-রিং, হাতে পেয়ে টাকা দিন।</p>
+</div>
+<div class="marq" id="delivery"><span>3D PRINTED / HARD PLASTIC / LIFETIME GUARANTEE / CASH ON DELIVERY / 10 FONTS / 10 COLOURS / DELIVERED IN ~5 WORKING DAYS / 3D PRINTED / HARD PLASTIC / LIFETIME GUARANTEE / CASH ON DELIVERY /</span></div>
+
+<div class="wrap grid" id="design">
+<div class="stage"><canvas id="cv"></canvas><div class="chip">DRAG TO ROTATE ↔</div><div class="price" id="price">৳230</div></div>
+
+<div>
+<div class="tabs" id="tabs"><button type="button" class="on" data-t="key"><b>Keyring</b><span>কি-রিং</span></button><button type="button" data-t="bag"><b>Bag tag</b><span>ব্যাগ ট্যাগ</span></button></div>
+<div class="step"><h2><span id="ht" style="margin:0;color:inherit;text-transform:inherit">01 Name</span> <span>max 16 characters</span></h2>
+<div class="ln"><i>1</i><input id="l1" maxlength="16" placeholder="e.g. Samiha" autocomplete="off"></div>
+<div class="ln" id="r2" hidden><i>2</i><input id="l2" maxlength="16" placeholder="2nd line" autocomplete="off"><button type="button" data-x="2" aria-label="Remove line 2">×</button></div>
+<div class="ln" id="r3" hidden><i>3</i><input id="l3" maxlength="16" placeholder="3rd line" autocomplete="off"><button type="button" data-x="3" aria-label="Remove line 3">×</button></div>
+<button type="button" class="dash" id="addl">+ Add a line <span style="font-weight:400;color:var(--mute)">(up to 3)</span></button></div>
+
+<div class="step"><h2>02 Font <span id="fl"></span></h2><div class="fonts" id="fonts"></div></div>
+
+<div class="step"><h2>03 Colours</h2>
+<div class="lab"><span>Good together</span><span>যে রংগুলো ভালো মানায়</span></div><div class="pre" id="pre"></div>
+<div class="lab"><span id="bl">Keyring</span><span id="bn"></span></div><div class="sw" id="bgs"></div>
+<div class="lab"><span>Letters</span><span id="fn"></span></div><div class="sw" id="fgs"></div></div>
+
+<div class="step"><h2>04 How many <span>5+ = free delivery in Dhaka</span></h2>
+<div class="q"><button id="mi">−</button><span id="qty">1</span><button id="pl">+</button></div></div>
+
+<form class="step" id="f" novalidate><h2>05 Order <span>pay on delivery</span></h2>
+<input id="nm" placeholder="Your name" autocomplete="name">
+<div class="row2"><input id="ph" type="tel" inputmode="tel" placeholder="01XXXXXXXXX" autocomplete="tel"><select id="ar"><option value="d">Dhaka city</option><option value="o">Outside Dhaka</option></select></div>
+<textarea id="ad" rows="2" placeholder="Full address" autocomplete="street-address"></textarea>
+<div class="sum"><span>Items</span><span id="s1"></span></div>
+<div class="sum"><span>Delivery</span><span id="s2"></span></div>
+<div class="sum t"><span>Total</span><span id="s3"></span></div>
+<button class="go" type="submit">Order on WhatsApp →</button><p id="msg" role="status"></p></form>
+</div></div>
+
+<div class="wrap">
+<div class="how" id="how"><div><b>01</b><p>Design it here. What you see is what we print.</p></div><div><b>02</b><p>We print and ship it to you in about 5 working days.</p></div><div><b>03</b><p>Pay cash when it’s in your hand. Nothing to pay now.</p></div></div>
+<footer>© Keyring Bangladeshi · Made with love in Dhaka</footer></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},WA="8801XXXXXXXXX",P=230,BP=230,T=window.THREE;
+var FONTS=[["Pacifico","Pacifico","400"],["Lobster","Lobster","400"],["Shrikhand","Shrikhand","400"],["Kaushan","Kaushan Script","400"],["Luckiest","Luckiest Guy","400"],["Titan","Titan One","400"],["Bowlby","Bowlby One","400"],["Chewy","Chewy","400"],["Marker","Permanent Marker","400"],["বাংলা","Baloo Da 2","800"],["Fredoka","Fredoka","700"],["Lilita","Lilita One","400"],["Bangers","Bangers","400"],["Sigmar","Sigmar One","400"],["Dancing","Dancing Script","700"],["Galada বাংলা","Galada","400"],["Atma বাংলা","Atma","700"],["Siliguri বাংলা","Hind Siliguri","700"],["Berkshire","Berkshire Swash","400"],["Playfair","Playfair Display","700"],["Bree Serif","Bree Serif","400"],["Abril","Abril Fatface","400"],["Courgette","Courgette","400"],["Satisfy","Satisfy","400"],["Righteous","Righteous","400"],["Great Vibes","Great Vibes","400"]];
+var COL=[["White","#ffffff"],["Yellow","#ffc21a"],["Orange","#ff6a00"],["Green","#00a843"],["Pink","#e0108c"],["Red","#d42727"],["Purple","#6f2f91"],["Sky","#00a3e0"],["Blue","#0055b8"],["Black","#121317"]];
+var S={f:1,bg:4,fg:0,qty:1,type:"key"};
+FONTS.forEach(function(f,i){var b=document.createElement("button");b.type="button";b.innerHTML='<span style="font-family:\''+f[1]+'\';font-weight:'+f[2].replace("italic ","")+';font-style:'+(f[2].indexOf("italic")>-1?"italic":"normal")+'">Your name</span><small>'+f[0]+'</small>';b.onclick=function(){S.f=i;ui()};$("#fonts").appendChild(b)});
+["bg","fg"].forEach(function(k){COL.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.style.background=c[1];b.setAttribute("aria-label",c[0]);b.onclick=function(){S[k]=i;ui()};$("#"+k+"s").appendChild(b)})});
+$("#l1").oninput=$("#l2").oninput=$("#l3").oninput=function(){ui()};
+$("#addl").onclick=function(){var r=$("#r2").hidden?$("#r2"):$("#r3");r.hidden=false;r.querySelector("input").focus();$("#addl").hidden=!$("#r2").hidden&&!$("#r3").hidden};
+[].forEach.call(document.querySelectorAll("[data-x]"),function(b){b.onclick=function(){var r=$("#r"+b.dataset.x);r.hidden=true;r.querySelector("input").value="";$("#addl").hidden=false;ui()}});
+$("#tabs").onclick=function(e){var b=e.target.closest("button");if(!b)return;S.type=b.dataset.t;[].forEach.call($("#tabs").children,function(x){x.classList.toggle("on",x===b)});ui()};
+var PRE=[[4,0],[9,1],[8,0],[5,0],[0,9],[6,1]];
+PRE.forEach(function(p){var b=document.createElement("button");b.type="button";b._p=p;b.innerHTML='<span class="dot" style="background:linear-gradient(135deg,'+COL[p[0]][1]+' 50%,'+COL[p[1]][1]+' 50%)"></span>'+COL[p[0]][0]+" + "+COL[p[1]][0];b.onclick=function(){S.bg=p[0];S.fg=p[1];ui()};$("#pre").appendChild(b)});
+$("#mi").onclick=function(){S.qty=Math.max(1,S.qty-1);ui()};$("#pl").onclick=function(){S.qty=Math.min(50,S.qty+1);ui()};
+$("#ar").onchange=function(){ui()};
+function lines(){var l=[$("#l1").value.trim(),$("#l2").value.trim(),$("#l3").value.trim()].filter(Boolean);return l.length?l:["Your name"]}
+function unit(){return S.type==="bag"?BP:P}
+function ship(){return $("#ar").value==="d"?(S.qty>=5?0:60):120}
+function ui(){
+  $("#ht").textContent=S.type==="bag"?"01 What should it say?":"01 Name";
+  $("#fl").textContent=FONTS[S.f][0];$("#bl").textContent=S.type==="bag"?"Bag tag":"Keyring";
+  [].forEach.call($("#fonts").children,function(b,i){b.classList.toggle("on",i===S.f)});
+  [].forEach.call($("#pre").children,function(b){b.classList.toggle("on",b._p[0]===S.bg&&b._p[1]===S.fg)});
+  ["bg","fg"].forEach(function(k){[].forEach.call($("#"+k+"s").children,function(b,i){b.classList.toggle("on",i===S[k])});$("#"+(k==="bg"?"bn":"fn")).textContent=COL[S[k]][0]});
+  var it=S.qty*unit(),d=ship();
+  $("#qty").textContent=S.qty;$("#price").textContent="৳"+it;
+  $("#s1").textContent="৳"+it;$("#s2").textContent=d?"৳"+d:"Free";$("#s3").textContent="৳"+(it+d);
+  draw3d();
+}
+
+/* ---- 3D ---- */
+var ren,scene,cam,grp,drag=false,ox=-.05,oy=.2,lx=0,ly=0,seq=0,bw=5,bh=2,cv=$("#cv");
+function fit(){var w=cv.clientWidth||340,h=cv.clientHeight||300;ren.setSize(w,h,false);cam.aspect=w/h;var t=2*Math.tan(cam.fov*Math.PI/360);cam.position.z=Math.max(7,Math.max(bw*1.45/(t*cam.aspect),bh*2.3/t));cam.updateProjectionMatrix();if(grp)ren.render(scene,cam)}
+function init3d(){
+  if(!T)return;
+  try{ren=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){ren=null;return}
+  ren.setPixelRatio(Math.min(devicePixelRatio||1,2));ren.outputEncoding=T.sRGBEncoding;
+  scene=new T.Scene();cam=new T.PerspectiveCamera(30,1,.1,100);
+  scene.add(new T.AmbientLight(0xffffff,.5));
+  var d=new T.DirectionalLight(0xffffff,.7);d.position.set(3,4,6);scene.add(d);
+  var d2=new T.DirectionalLight(0xffffff,.25);d2.position.set(-4,-2,3);scene.add(d2);
+  grp=new T.Group();scene.add(grp);
+  cv.addEventListener("pointerdown",function(e){drag=true;lx=e.clientX;ly=e.clientY;cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener("pointermove",function(e){if(!drag)return;oy=Math.max(-1.2,Math.min(1.2,oy+(e.clientX-lx)*.012));ox=Math.max(-.7,Math.min(.7,ox+(e.clientY-ly)*.008));lx=e.clientX;ly=e.clientY});
+  ["pointerup","pointercancel"].forEach(function(n){cv.addEventListener(n,function(){drag=false})});
+  if(window.ResizeObserver)new ResizeObserver(fit).observe(cv);else addEventListener("resize",fit);
+  fit();
+  (function loop(t){requestAnimationFrame(loop);if(!drag)oy+=(.2-oy)*.03;grp.rotation.y=oy+(drag?0:Math.sin(t/1300)*.25);grp.rotation.x=ox;try{ren.render(scene,cam)}catch(e){}})(0);
+}
+function clear(){while(grp.children.length){var m=grp.children.pop();m.geometry.dispose();if(m.material.map)m.material.map.dispose();m.material.dispose()}}
+function mesh(ls,f,id){
+  if(id!==seq)return;clear();
+  var font=f[2]+" 160px '"+f[1]+"',sans-serif",m=document.createElement("canvas").getContext("2d"),mw=0,LH=200,PD=50;
+  m.font=font;var ms=ls.map(function(l){var q=m.measureText(l);return[q.width,q.actualBoundingBoxAscent||120,q.actualBoundingBoxDescent||30]}),G=14,ys=[],BAG=S.type==="bag",TB=BAG?110:0,yy=PD+TB,LT=BAG?0:70,HX=LT+PD-58;
+  ms.forEach(function(r){yy+=r[1];ys.push(yy);yy+=r[2]+G});
+  var W=Math.ceil(Math.max.apply(null,ms.map(function(r){return r[0]})))+PD*2+LT,H=Math.ceil(yy-G+PD);
+  function cvs(stroke){var c=document.createElement("canvas");c.width=W;c.height=H;var q=c.getContext("2d");q.font=font;q.textAlign="center";q.textBaseline="alphabetic";q.fillStyle=q.strokeStyle="#fff";q.lineJoin="round";
+    if(stroke&&BAG){var cx=W/2,tc=100,trd=90,bot=ys[0]-ms[0][1]*.55;q.beginPath();q.moveTo(cx-trd,tc);q.arc(cx,tc,trd,Math.PI,0,false);q.lineTo(cx+trd,bot);q.lineTo(cx-trd,bot);q.closePath();q.fill()}
+    if(stroke){q.lineWidth=40;ls.forEach(function(l,i){var wd=ms[i][0],hh=ms[i][1]*.55,x0=(W+LT)/2-wd/2,t=ys[i]-hh;q.strokeRect(x0,t,wd,hh);q.fillRect(x0,t,wd,hh)})}
+    ls.forEach(function(l,i){var y=ys[i];if(stroke){q.lineWidth=56;q.strokeText(l,(W+LT)/2,y)}q.fillText(l,(W+LT)/2,y)});
+    if(stroke&&!BAG){/* side lug: hole at middle height for the ring */
+      var hy=Math.round(H/2),row=q.getImageData(0,hy,W,1).data,x=HX+30;while(x<W/2&&row[x*4+3]<128)x++;
+      q.fillRect(HX,hy-34,x-HX+8,68);q.beginPath();q.arc(HX,hy,48,0,Math.PI*2);q.fill();
+      q.globalCompositeOperation="destination-out";q.beginPath();q.arc(HX,hy,24,0,Math.PI*2);q.fill();q.globalCompositeOperation="source-over"}
+    if(stroke&&BAG){q.globalCompositeOperation="destination-out";q.beginPath();q.arc(W/2,100,28,0,Math.PI*2);q.fill();q.globalCompositeOperation="source-over"}
+    var t=new T.CanvasTexture(c);t.minFilter=T.LinearFilter;t.generateMipmaps=false;return t}
+  var k=.005,w=W*k,h=H*k,bt=cvs(1),tt=cvs(0),bg=new T.Color(COL[S.bg][1]).convertSRGBToLinear(),fg=new T.Color(COL[S.fg][1]).convertSRGBToLinear();
+  var pg=new T.PlaneGeometry(w,h),i,mt;
+  for(i=0;i<12;i++){mt=new T.Mesh(pg,new T.MeshStandardMaterial({map:bt,transparent:true,alphaTest:.5,roughness:.5,side:T.DoubleSide,color:bg.clone().multiplyScalar(.55).lerp(bg,i/11)}));mt.position.z=i*.02;grp.add(mt)}
+  for(i=0;i<8;i++){mt=new T.Mesh(pg,new T.MeshStandardMaterial({map:tt,transparent:true,alphaTest:.5,roughness:.5,side:T.DoubleSide,color:fg.clone().multiplyScalar(.6).lerp(fg,i/7)}));mt.position.z=.25+i*.02;grp.add(mt)}
+  var ringMat=new T.MeshStandardMaterial({color:0xdadae2,metalness:.6,roughness:.3});
+  if(S.type==="bag"){
+    /* BAG TAG: top tab with a hole, ring hangs from the top centre */
+    var cy=h/2-100*k;
+    var BR=.62,rg=new T.Mesh(new T.TorusGeometry(BR,.055,16,48),ringMat);
+    rg.position.set(0,cy+BR-.02,.11);rg.rotation.y=.35;grp.add(rg);
+    var top=cy+BR*2+.06,s2=Math.min(1,6/w,5.2/(h+top-h/2+.1));
+    grp.scale.setScalar(s2);grp.position.x=0;grp.position.y=-((top-h/2)/2)*s2;
+    bw=w*s2;bh=(top+h/2)*s2;fit();
+  }else{
+    /* KEYRING: ring passes through the hole on the left, at middle height */
+    var R=.55,hx=(HX-W/2)*k,ring=new T.Mesh(new T.TorusGeometry(R,.045,16,48),ringMat);
+    ring.position.set(hx-R,0,.11);ring.rotation.x=.9;grp.add(ring);
+    var left=hx-R*2-.05,right=w/2,s=Math.min(1,6/(right-left));grp.scale.setScalar(s);grp.position.x=-(left+right)/2*s;grp.position.y=0;bw=(right-left)*s;bh=Math.max(h,R*1.5)*s;fit();
+  }
+}
+function draw3d(){
+  if(!ren)return;
+  var l=lines(),f=FONTS[S.f],id=++seq,go=function(){mesh(l,f,id)};
+  if(document.fonts&&document.fonts.load)document.fonts.load(f[2]+" 100px '"+f[1]+"'",l.join("")).then(go,go);else go();
+}
+
+/* ---- order ---- */
+$("#f").addEventListener("submit",function(e){
+  e.preventDefault();
+  var n=$("#nm").value.trim(),p=$("#ph").value.replace(/[\s-]/g,""),a=$("#ad").value.trim(),msg=$("#msg");
+  if(!n||!/^(\+?88)?01\d{9}$/.test(p)||!a){msg.textContent="Please add your name, a valid BD phone number (01XXXXXXXXX) and your address.";msg.scrollIntoView({block:"center"});return}
+  msg.textContent="";var d=ship(),t=["New "+(S.type==="bag"?"bag tag":"keyring")+" order (pay on delivery)","Text: "+lines().join(" / "),"Font: "+FONTS[S.f][0],(S.type==="bag"?"Bag tag":"Keyring")+": "+COL[S.bg][0]+" · Letters: "+COL[S.fg][0],"Qty: "+S.qty,"Delivery: "+(d?"৳"+d:"Free"),"Total: ৳"+(S.qty*unit()+d),"Name: "+n,"Phone: "+p,"Address: "+a];
+  var u="https://wa.me/"+WA+"?text="+encodeURIComponent(t.join("\n"));var txt=t.join("\n");msg.style.color="var(--ink)";msg.innerHTML='<b>Order ready.</b><br><a href="'+u+'" target="_blank" rel="noopener noreferrer" style="color:var(--lime)">1. Send on WhatsApp</a><br><a href="#" id="cp" style="color:var(--lime)">2. Copy order text</a><textarea id="ot" readonly rows="6" style="margin-top:8px;font-size:.8rem"></textarea>';$("#ot").value=txt;$("#cp").onclick=function(ev){ev.preventDefault();var o=$("#ot");o.select();try{document.execCommand("copy");this.textContent="Copied. Paste it in WhatsApp"}catch(x){}};msg.scrollIntoView({block:"center"});
+});
+init3d();ui();
+})();
+</script>
+<script>(function(){var h=document.getElementById("top");function f(){document.documentElement.style.setProperty("--nh",h.offsetHeight+"px")}f();addEventListener("resize",f);addEventListener("load",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})();</script>
+</body></html>
